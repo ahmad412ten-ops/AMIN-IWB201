@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>الوجبات</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <table class="students-table">
+            <thead>
+                <tr>
+                    <th>الرمز</th>
+                    <th>الوجبة</th>
+                    <th>السعر</th>
+                    <th>إظهار التفاصيل</th>
+                    <th>اختيار</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SF-001</td>
+                    <td>وجبة سمك بوري مشوي لشخصين</td>
+                    <td>10000 ل.س</td>
+                    <td>
+                        <input type="checkbox" onchange="toggleDetails('d1')" />
+                    </td>
+                    <td>
+                        <input type="checkbox" class="select-meal" />
+                    </td>
+                </tr>
+
+                <tr id="d1" class="details-row">
+                    <td colspan="5">
+                        <div class="details-box">
+                            <img src="images/fish.jpg" alt="سمك مشوي" />
+
+                            <div class="details-info">
+                                <h3>مكونات الوجبة:</h3>
+                                <ul>
+                                    <li>سمك بوري طازج</li>
+                                    <li>بهارات خاصة</li>
+                                    <li>ليمون وزيت زيتون</li>
+                                    <li>طبق سلطة</li>
+                                    <li>خبز</li>
+                                </ul>
+
+                                <label>
+                                    الكمية:
+                                    <input
+                                        type="number"
+                                        min="1"
+                                        value="1"
+                                        onchange="
+                                            updateTotal('t1', 10000, this.value)
+                                        "
+                                    />
+                                </label>
+
+                                <div id="t1" class="total">
+                                    السعر الكلي: 10000 ل.س
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>SF-002</td>
+                    <td>وجبة دجاج مشوي مع بطاطا</td>
+                    <td>8000 ل.س</td>
+                    <td>
+                        <input type="checkbox" onchange="toggleDetails('d2')" />
+                    </td>
+                    <td>
+                        <input type="checkbox" class="select-meal" />
+                    </td>
+                </tr>
+
+                <tr id="d2" class="details-row">
+                    <td colspan="5">
+                        <div class="details-box">
+                            <img src="images/chicken.jpg" alt="دجاج مشوي" />
+
+                            <div class="details-info">
+                                <h3>مكونات الوجبة:</h3>
+                                <ul>
+                                    <li>دجاج طازج</li>
+                                    <li>بطاطا مقلية</li>
+                                    <li>صلصة ثوم</li>
+                                    <li>مخلل</li>
+                                </ul>
+
+                                <label>
+                                    الكمية:
+                                    <input
+                                        type="number"
+                                        min="1"
+                                        value="1"
+                                        onchange="
+                                            updateTotal('t2', 8000, this.value)
+                                        "
+                                    />
+                                </label>
+
+                                <div id="t2" class="total">
+                                    السعر الكلي: 8000 ل.س
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>SF-003</td>
+                    <td>وجبة لحمة مشوية مشكلة</td>
+                    <td>12000 ل.س</td>
+                    <td>
+                        <input type="checkbox" onchange="toggleDetails('d3')" />
+                    </td>
+                    <td><input type="checkbox" class="select-meal" /></td>
+                </tr>
+
+                <tr id="d3" class="details-row">
+                    <td colspan="5">
+                        <div class="details-box">
+                            <img src="images/beef.jpg" />
+                            <div class="details-info">
+                                <h3>مكونات الوجبة:</h3>
+                                <ul>
+                                    <li>كباب</li>
+                                    <li>شيش طاووق</li>
+                                    <li>ريش غنم</li>
+                                    <li>سلطة</li>
+                                </ul>
+                                الكمية:
+                                <input
+                                    type="number"
+                                    min="1"
+                                    value="1"
+                                    onchange="
+                                        updateTotal('t3', 12000, this.value)
+                                    "
+                                />
+                                <div id="t3" class="total">
+                                    السعر الكلي: 12000 ل.س
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>SF-004</td>
+                    <td>وجبة شاورما عربي</td>
+                    <td>6000 ل.س</td>
+                    <td>
+                        <input type="checkbox" onchange="toggleDetails('d4')" />
+                    </td>
+                    <td><input type="checkbox" class="select-meal" /></td>
+                </tr>
+
+                <tr id="d4" class="details-row">
+                    <td colspan="5">
+                        <div class="details-box">
+                            <img src="images/shawarma.jpg" />
+                            <div class="details-info">
+                                <h3>مكونات الوجبة:</h3>
+                                <ul>
+                                    <li>شاورما دجاج</li>
+                                    <li>بطاطا</li>
+                                    <li>مخلل</li>
+                                </ul>
+                                الكمية:
+                                <input
+                                    type="number"
+                                    min="1"
+                                    value="1"
+                                    onchange="
+                                        updateTotal('t4', 6000, this.value)
+                                    "
+                                />
+                                <div id="t4" class="total">
+                                    السعر الكلي: 6000 ل.س
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>SF-005</td>
+                    <td>وجبة فلافل مع مقبلات</td>
+                    <td>4000 ل.س</td>
+                    <td>
+                        <input type="checkbox" onchange="toggleDetails('d5')" />
+                    </td>
+                    <td><input type="checkbox" class="select-meal" /></td>
+                </tr>
+
+                <tr id="d5" class="details-row">
+                    <td colspan="5">
+                        <div class="details-box">
+                            <img src="images/falafel.jpg" />
+                            <div class="details-info">
+                                <h3>مكونات الوجبة:</h3>
+                                <ul>
+                                    <li>فلافل</li>
+                                    <li>حمص</li>
+                                    <li>مخلل</li>
+                                    <li>خبز</li>
+                                </ul>
+                                الكمية:
+                                <input
+                                    type="number"
+                                    min="1"
+                                    value="1"
+                                    onchange="
+                                        updateTotal('t5', 4000, this.value)
+                                    "
+                                />
+                                <div id="t5" class="total">
+                                    السعر الكلي: 4000 ل.س
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <div style="text-align: center; margin: 30px">
+            <button onclick="showForm()">متابعة</button>
+        </div>
+        <div
+            id="orderForm"
+            style="
+                display: none;
+                width: 60%;
+                margin: 20px auto;
+                text-align: right;
+            "
+        >
+            <h3>معلومات الزبون</h3>
+
+            الاسم الكامل:
+            <input type="text" id="fullName" /><br /><br />
+
+            رقم الحساب المصرفي:
+            <input type="text" id="bankNumber" /><br /><br />
+
+            التاريخ:
+            <input type="text" id="date" placeholder="dd-mm-yyyy" /><br /><br />
+
+            رقم الموبايل:
+            <input type="text" id="mobile" /><br /><br />
+
+            <button onclick="sendOrder()">إرسال</button>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
